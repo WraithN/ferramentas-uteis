@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wraithn.github.io/ferramentas-uteis/sitemap.xml

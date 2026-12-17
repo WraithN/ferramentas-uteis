@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Áudio: extrair, cortar e gravar no navegador — Ferramentas Úteis</title>
+<meta name="description" content="Como extrair a faixa de som de um vídeo, cortar trechos e gravar recados rápidos pelo navegador — e por que o arquivo às vezes vem em m4a em vez de mp3." />
+<link rel="canonical" href="https://wraithn.github.io/ferramentas-uteis/posts/audio/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Áudio: extrair, cortar e gravar no navegador" />
+<meta property="og:description" content="Extrair a faixa de som, cortar trechos e gravar recados — direto no navegador." />
+<meta property="og:url" content="https://wraithn.github.io/ferramentas-uteis/posts/audio/" />
+<meta property="og:locale" content="pt_BR" />
+<link rel="stylesheet" href="../../assets/style.css" />
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CollectionPage",
+  "name":"Áudio: extrair, cortar e gravar no navegador",
+  "url":"https://wraithn.github.io/ferramentas-uteis/posts/audio/",
+  "inLanguage":"pt-BR",
+  "isPartOf":{"@type":"CollectionPage","name":"Ferramentas Úteis","url":"https://wraithn.github.io/ferramentas-uteis/"},
+  "mainEntity":{
+    "@type":"ItemList",
+    "itemListElement":[
+      {"@type":"ListItem","position":1,"name":"tik2mp4 — baixar o áudio do TikTok em MP3","url":"https://tik2mp4.com/pt/download-tiktok-mp3"},
+      {"@type":"ListItem","position":2,"name":"mp3cut — cortar áudio no navegador","url":"https://mp3cut.net/"},
+      {"@type":"ListItem","position":3,"name":"Vocaroo — gravar voz direto no navegador","url":"https://vocaroo.com/"}
+    ]
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../">Ferramentas Úteis</a>
+    <nav class="top">
+      <a href="../tiktok/">TikTok</a>
+      <a href="../audio/">Áudio</a>
+      <a href="../imagem/">Imagem</a>
+      <a href="../utilidades/">Utilidades</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="../../">Início</a> / Áudio</p>
+
+    <h1>Áudio: extrair, cortar e gravar no navegador</h1>
+
+    <p class="lead">
+      Tirar a música de um vídeo, cortar dez segundos de uma entrevista, mandar um recado de voz.
+      Nada disso precisa de programa instalado.
+    </p>
+
+    <h2>Por que o arquivo "MP3" às vezes não é MP3</h2>
+    <p>
+      Essa é a confusão mais comum. Quando você extrai o som de um vídeo, a ferramenta normalmente
+      não converte nada: ela copia a faixa de áudio original do arquivo. E a faixa original da
+      maioria das plataformas de vídeo é <strong>AAC</strong>, guardada dentro de um contêiner MP4.
+    </p>
+    <p>
+      Convertê-la para MP3 de verdade exige um codificador (ffmpeg, Audacity) e tempo de processamento.
+      Muitos sites não fazem isso — só renomeiam o arquivo para <code>.mp3</code>. iPhone toca sem
+      reclamar, mas parte dos Android antigos, rádios de carro e players de mesa acusam "arquivo
+      corrompido", porque a extensão não bate com o conteúdo.
+    </p>
+    <div class="note">
+      <p>
+        <strong>Como saber o que você recebeu:</strong> se o arquivo abre normalmente em qualquer
+        player, está tudo certo. Se algum aparelho recusar, é sinal de extensão trocada. Arquivos com
+        extensão <code>.m4a</code> são AAC legítimo e tocam em qualquer player moderno.
+      </p>
+    </div>
+
+    <h2>Ferramentas</h2>
+
+    <a class="card" href="https://tik2mp4.com/pt/download-tiktok-mp3">
+      <span class="tag">Escolha principal</span>
+      <h3>Baixar o áudio do TikTok em MP3</h3>
+      <p>
+        Cola o link público do vídeo e recebe só a faixa de som, sem o vídeo. O arquivo chega como
+        <code>.m4a</code> (AAC) — o formato original da plataforma — o que evita o problema de
+        "arquivo corrompido" em aparelho antigo. Sem cadastro, sem instalar nada, no celular ou no PC.
+      </p>
+      <span class="url">tik2mp4.com/pt/download-tiktok-mp3</span>
+    </a>
+
+    <a class="card" href="https://mp3cut.net/">
+      <h3>Cortar um trecho de áudio</h3>
+      <p>
+        Abre o arquivo, marca o início e o fim na forma de onda e exporta só o pedaço escolhido.
+        Aceita MP3, M4A e WAV, e o processamento roda no próprio navegador — o arquivo não sobe para
+        servidor nenhum. Bom para tirar o refrão de uma música ou isolar uma frase.
+      </p>
+      <span class="url">mp3cut.net</span>
+    </a>
+
+    <a class="card" href="https://vocaroo.com/">
+      <h3>Gravar voz e mandar o link</h3>
+      <p>
+        Aperta o botão, fala e recebe um link para compartilhar. Não tem conta, não tem app, e a
+        gravação fica disponível por um período — bom para recado rápido ou para testar microfone
+        antes de uma chamada.
+      </p>
+      <span class="url">vocaroo.com</span>
+    </a>
+
+    <h2>Quando vale instalar programa</h2>
+    <p>
+      Se você precisa converter de verdade para MP3, ajustar volume, remover ruído ou juntar várias
+      faixas, o navegador começa a atrapalhar. Nesse caso, o <a href="https://www.audacityteam.org/">Audacity</a>
+      (gratuito, Windows/Mac/Linux) resolve em uma tela e exporta MP3 com a taxa de bits que você
+      escolher. Para uma tarefa só, não compensa; a partir da terceira ou quarta, compensa.
+    </p>
+
+    <p class="meta">Última revisão: dezembro de 2026.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Ferramentas Úteis — coleção independente, mantida por <a href="https://github.com/WraithN">WraithN</a>.</p>
+    <p>Sem anúncios, sem cadastro, sem afiliação com as ferramentas listadas.</p>
+  </div>
+</footer>
+
+</body>
+</html>
